@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="px-6 py-8 flex flex-col h-full min-h-screen overflow-y-auto">
+    <div class="flex items-center mb-8">
+        <a href="{{ url_for('index') }}" class="text-blue-500 font-bold text-lg flex items-center px-4 py-2 bg-blue-500/10 rounded-full transition-all duration-300 ease-out active:scale-95 active:bg-blue-500/20">
+            <span class="mr-1 text-2xl">‹</span> Volver
+        </a>
+    </div>
+    
+    <h1 class="text-2xl font-black tracking-tight mb-8 px-2 uppercase">GUIA PARA REZAR EL ROSARIO DE EMAUS</h1>
+    
+    <div class="space-y-8 pb-12">
+        <!-- Tarjeta de Bienvenida -->
+        <div class="p-6 bg-gradient-to-br from-blue-600 to-blue-500 text-white rounded-[2.5rem] shadow-2xl shadow-blue-500/30">
+            <p class="text-lg font-medium leading-relaxed italic">
+                "Este rosario nos invita a caminar junto a Jesús, reconociéndolo en su Palabra y en la Fracción del Pan."
+            </p>
+        </div>
+
+        <div class="space-y-8">
+            <div class="p-6 rounded-[2.2rem] glass">
+                <h3 class="text-blue-500 font-bold uppercase tracking-widest text-[0.65rem] mb-3">Paso 1</h3>
+                <h4 class="text-xl font-bold mb-2">La Preparación</h4>
+                <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed">
+                    Inicia con la Señal de la Cruz y la <strong>Oración Introductoria</strong>. Es el momento de pedir al Espíritu Santo que abra tu corazón al misterio.
+                </p>
+            </div>
+
+            <div class="p-6 rounded-[2.2rem] glass">
+                <h3 class="text-blue-500 font-bold uppercase tracking-widest text-[0.65rem] mb-3">Paso 2</h3>
+                <h4 class="text-xl font-bold mb-2">Estructura del Misterio</h4>
+                <p class="text-gray-500 dark:text-gray-400 text-sm mb-4">Cada uno de los 5 misterios sigue este orden sagrado:</p>
+                <ul class="space-y-3 text-sm font-medium">
+                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-blue-500 rounded-full mr-3"></span> Lectura del Evangelio</li>
+                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-blue-500 rounded-full mr-3"></span> Meditación y Reflexión</li>
+                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-blue-500 rounded-full mr-3"></span> 1 Padre Nuestro</li>
+                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-blue-500 rounded-full mr-3"></span> 10 Ave Marías (Denario)</li>
+                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-blue-500 rounded-full mr-3"></span> Gloria y Oh Jesús Mío</li>
+                </ul>
+            </div>
+
+            <div class="p-6 rounded-[2.2rem] glass">
+                <h3 class="text-blue-500 font-bold uppercase tracking-widest text-[0.65rem] mb-3">Paso 3</h3>
+                <h4 class="text-xl font-bold mb-2">El Encuentro Final</h4>
+                <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed">
+                    Tras los cinco misterios, recitamos la <strong>Oración Conclusiva</strong>. Salimos al mundo con el corazón ardiente, listos para reconocer a Jesús en el prójimo.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
